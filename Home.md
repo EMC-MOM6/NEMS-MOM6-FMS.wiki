@@ -1,0 +1,10 @@
+Welcome to the NEMS-MOM6-FMS wiki!
+
+This is a container so that NEMS app can just point to one submodule for MOM6. 
+This repo contains the compile/build information as well as three submodules: FMS, mkmf and MOM6. 
+
+
+
+# Tags 
+**NEMSMOM6_FMS_warsaw_201803_MOM6_Oct201723**
+* This commit points to FMS GFDL tag warsaw_201803 and to the EMC-MOM6 tag EMC_MOM6_2017Oct23 (see https://github.com/EMC-MOM6/MOM6/wiki). 
