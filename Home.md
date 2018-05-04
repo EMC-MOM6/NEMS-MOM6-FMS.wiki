@@ -7,4 +7,5 @@ This repo contains the compile/build information as well as three submodules: FM
 
 # Tags 
 **NEMSMOM6_FMS_warsaw_201803_MOM6_Oct201723**
+* Hash:  e9728b15d2df60eebb5418e4fb888b964a95a506
 * This commit points to FMS GFDL tag warsaw_201803 and to the EMC-MOM6 tag EMC_MOM6_2017Oct23 (see https://github.com/EMC-MOM6/MOM6/wiki). 
